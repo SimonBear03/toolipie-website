@@ -2,7 +2,9 @@
   "name": "toolipie-website",
   "private": true,
   "version": "0.1.0",
-  "engines": { "node": ">=20 <21" },
+  "engines": {
+    "node": ">=24.24.0 <25"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -12,7 +14,7 @@
   },
   "dependencies": {
     "lucide-react": "^1.23.0",
-    "next": "^15.5.2",
+    "next": "15.5.29",
     "react": "^19.1.1",
     "react-dom": "^19.0.0"
   },
@@ -22,9 +24,12 @@
     "@types/react-dom": "^19.0.0",
     "autoprefixer": "^10.4.20",
     "eslint": "^9.34.0",
-    "eslint-config-next": "^15.5.2",
+    "eslint-config-next": "15.5.29",
     "postcss": "^8.4.41",
     "tailwindcss": "^3.4.9",
     "typescript": "^5.5.4"
+  },
+  "overrides": {
+    "sharp": "0.35.6"
   }
 }

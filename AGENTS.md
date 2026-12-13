@@ -9,7 +9,7 @@
 - Build output: `out/` (static export).
 
 ## Build, Test, and Development Commands
-- `nvm use`: select Node 20 (required by `.nvmrc` and `package.json` engines).
+- `nvm use`: select Node 24.24.0 or newer on the 24.x line (required by `.nvmrc` and `package.json` engines).
 - `npm install`: install dependencies.
 - `npm run dev`: start Next.js dev server.
 - `npm run lint`: run ESLint (Next.js config).
@@ -36,7 +36,7 @@
 - Requirements: no ESLint errors, type-safe, build succeeds, and routes/components documented in code where non-obvious.
 
 ## Security & Configuration Tips
-- Runtime: Node 20 only. No secrets required; site is statically exported.
+- Runtime: Node 24.24.0 or newer on the 24.x line. No secrets required; site is statically exported.
 - Avoid server-only code in client routes; prefer `src/server/` for future server code.
 - Respect `public/CNAME` and static export constraints (images are unoptimized).
 

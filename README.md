@@ -10,15 +10,15 @@ A minimal Next.js 15 (App Router, TypeScript) site set up for static export to G
 - ESLint (Next defaults), Dependabot, GitHub Actions deploy to Pages
 
 ## Requirements
-- Node 20 (see `.nvmrc` and `"engines"` in `package.json`)
+- Node 24.24.0 or newer on the 24.x line (see `.nvmrc` and `"engines"` in `package.json`)
 
 ## Getting Started
 ```bash
-# Use Node 20
+# Use Node 24.24.0 or newer on the 24.x line
 nvm use
 
 # Install deps
-npm install
+npm ci
 
 # Dev server
 npm run dev
